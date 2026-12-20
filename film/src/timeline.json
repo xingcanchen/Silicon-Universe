@@ -1,0 +1,744 @@
+{
+ "demo": [
+  {
+   "name": "question",
+   "at": 0,
+   "dur": 572,
+   "cues": [
+    {
+     "text": "七加五，等于十二。",
+     "en": "Seven plus five is twelve.",
+     "start": 14,
+     "end": 146
+    },
+    {
+     "text": "这个答案，你可能脱口而出。",
+     "en": "You can probably answer without thinking.",
+     "start": 146,
+     "end": 327
+    },
+    {
+     "text": "可是一块硅，又是怎样算出它的呢？",
+     "en": "How does a piece of silicon do it?",
+     "start": 327,
+     "end": 554
+    }
+   ]
+  },
+  {
+   "name": "home",
+   "at": 572,
+   "dur": 464,
+   "cues": [
+    {
+     "text": "打开硅基宇宙。",
+     "en": "Welcome to Silicon Universe.",
+     "start": 39,
+     "end": 124
+    },
+    {
+     "text": "转动眼前的芯片，选一个入口。",
+     "en": "Rotate the chip and choose a starting point.",
+     "start": 124,
+     "end": 291
+    },
+    {
+     "text": "我们从最小的结构看起。",
+     "en": "Let’s begin at the smallest scale.",
+     "start": 291,
+     "end": 428
+    }
+   ]
+  },
+  {
+   "name": "lattice",
+   "at": 1036,
+   "dur": 509,
+   "cues": [
+    {
+     "text": "晶体内部，一个硅原子和四个近邻形成共价键。",
+     "en": "In bulk silicon, each atom bonds to four neighbors.",
+     "start": 60,
+     "end": 302
+    },
+    {
+     "text": "转一下视角，就能看出这个四面体。",
+     "en": "Orbit the lattice to see the tetrahedron.",
+     "start": 302,
+     "end": 494
+    }
+   ]
+  },
+  {
+   "name": "junction",
+   "at": 1545,
+   "dur": 591,
+   "cues": [
+    {
+     "text": "给结的两侧加上反向偏压，",
+     "en": "Apply reverse bias to the junction.",
+     "start": 54,
+     "end": 211
+    },
+    {
+     "text": "中间的耗尽区会变宽。",
+     "en": "The depletion region widens.",
+     "start": 211,
+     "end": 356
+    },
+    {
+     "text": "再把偏压反过来，看势垒怎样降低。",
+     "en": "Reverse the bias and watch the barrier fall.",
+     "start": 356,
+     "end": 573
+    }
+   ]
+  },
+  {
+   "name": "mos",
+   "at": 2136,
+   "dur": 581,
+   "cues": [
+    {
+     "text": "现在，慢慢抬高栅极电压。",
+     "en": "Raise the gate voltage.",
+     "start": 43,
+     "end": 216
+    },
+    {
+     "text": "越过阈值，沟道开始导电。",
+     "en": "Above threshold the channel conducts.",
+     "start": 216,
+     "end": 368
+    },
+    {
+     "text": "下方的曲线记录了电流的变化。",
+     "en": "The plots below show the change in current.",
+     "start": 368,
+     "end": 561
+    }
+   ]
+  },
+  {
+   "name": "gates",
+   "at": 2717,
+   "dur": 500,
+   "cues": [
+    {
+     "text": "把器件拆开。",
+     "en": "Separate the device layers.",
+     "start": 66,
+     "end": 132
+    },
+    {
+     "text": "栅极从覆盖一个平面，变成包住三个侧面，",
+     "en": "The gate goes from a flat surface to three sides,",
+     "start": 132,
+     "end": 356
+    },
+    {
+     "text": "再到环绕每一片沟道。",
+     "en": "then wraps all the way around each sheet.",
+     "start": 356,
+     "end": 479
+    }
+   ]
+  },
+  {
+   "name": "xor",
+   "at": 3217,
+   "dur": 495,
+   "cues": [
+    {
+     "text": "两个输入，什么时候输出 1？",
+     "en": "When does the output go high?",
+     "start": 38,
+     "end": 202
+    },
+    {
+     "text": "切换异或门的输入。",
+     "en": "Toggle the two inputs of an XOR gate.",
+     "start": 202,
+     "end": 301
+    },
+    {
+     "text": "只有两边不同，输出才会被拉高。",
+     "en": "Only different inputs produce a one.",
+     "start": 301,
+     "end": 476
+    }
+   ]
+  },
+  {
+   "name": "cell",
+   "at": 3712,
+   "dur": 471,
+   "cues": [
+    {
+     "text": "同一组开关，还可以换成三维视图。",
+     "en": "Inspect a gate as a three-dimensional cell.",
+     "start": 59,
+     "end": 243
+    },
+    {
+     "text": "沿着金属线，就能找到接通的晶体管。",
+     "en": "Follow the metal to the conducting transistors.",
+     "start": 243,
+     "end": 450
+    }
+   ]
+  },
+  {
+   "name": "alu",
+   "at": 4183,
+   "dur": 567,
+   "cues": [
+    {
+     "text": "回到 7 + 5。",
+     "en": "Back to 7 + 5.",
+     "start": 81,
+     "end": 167
+    },
+    {
+     "text": "最低位的 1 加 1，写下 0，向左进 1。",
+     "en": "The low column adds two ones. Write zero and carry one.",
+     "start": 167,
+     "end": 399
+    },
+    {
+     "text": "下一位，还得算上这次进位。",
+     "en": "The next column must include that carry.",
+     "start": 399,
+     "end": 546
+    }
+   ]
+  },
+  {
+   "name": "sequential",
+   "at": 4750,
+   "dur": 519,
+   "cues": [
+    {
+     "text": "怎样把结果留到下一拍？",
+     "en": "How do we keep the result until the next cycle?",
+     "start": 44,
+     "end": 167
+    },
+    {
+     "text": "先给寄存器送入数据，再让时钟跳到高电平。",
+     "en": "Apply data, then drive the register clock high.",
+     "start": 167,
+     "end": 424
+    },
+    {
+     "text": "输出更新了。",
+     "en": "The output updates.",
+     "start": 424,
+     "end": 501
+    }
+   ]
+  },
+  {
+   "name": "cpu",
+   "at": 5269,
+   "dur": 538,
+   "cues": [
+    {
+     "text": "在处理器里，几条指令可以同时工作。",
+     "en": "A processor can overlap instructions.",
+     "start": 68,
+     "end": 257
+    },
+    {
+     "text": "看这一拍，有的正在取指，",
+     "en": "In this cycle one instruction is fetched",
+     "start": 257,
+     "end": 414
+    },
+    {
+     "text": "有的已经准备写回。",
+     "en": "while another reaches write-back.",
+     "start": 414,
+     "end": 520
+    }
+   ]
+  },
+  {
+   "name": "stall",
+   "at": 5807,
+   "dur": 509,
+   "cues": [
+    {
+     "text": "如果加法需要的数据还没从内存读出来呢？",
+     "en": "What if the addition depends on a pending load?",
+     "start": 64,
+     "end": 263
+    },
+    {
+     "text": "逐拍走一遍，",
+     "en": "Step through the cycles.",
+     "start": 263,
+     "end": 349
+    },
+    {
+     "text": "就能看到流水线为它停了一拍。",
+     "en": "The pipeline stalls for one cycle.",
+     "start": 349,
+     "end": 489
+    }
+   ]
+  },
+  {
+   "name": "cache",
+   "at": 6316,
+   "dur": 543,
+   "cues": [
+    {
+     "text": "同一块矩阵，按行读和按列读，结果一样。",
+     "en": "Two traversal orders visit the same matrix elements.",
+     "start": 72,
+     "end": 322
+    },
+    {
+     "text": "缓存的命中率，却可能相差很远。",
+     "en": "Their cache hit rates can be very different.",
+     "start": 322,
+     "end": 521
+    }
+   ]
+  },
+  {
+   "name": "bento",
+   "at": 6859,
+   "dur": 543,
+   "cues": [
+    {
+     "text": "把数组放在连续地址上。",
+     "en": "Store the array at consecutive addresses.",
+     "start": 77,
+     "end": 197
+    },
+    {
+     "text": "读到一个元素时，旁边的几个元素，",
+     "en": "A single read often brings adjacent elements",
+     "start": 197,
+     "end": 394
+    },
+    {
+     "text": "往往已经跟着它进了缓存。",
+     "en": "into the cache in the same block.",
+     "start": 394,
+     "end": 525
+    }
+   ]
+  },
+  {
+   "name": "silicon",
+   "at": 7402,
+   "dur": 500,
+   "cues": [
+    {
+     "text": "把这些电路放到同一颗芯片上。",
+     "en": "Place these circuits on a single die.",
+     "start": 50,
+     "end": 218
+    },
+    {
+     "text": "下方排着标准单元，",
+     "en": "Rows of standard cells sit below.",
+     "start": 218,
+     "end": 321
+    },
+    {
+     "text": "上方的金属层负责连接它们。",
+     "en": "Metal layers above connect them.",
+     "start": 321,
+     "end": 480
+    }
+   ]
+  },
+  {
+   "name": "route",
+   "at": 7902,
+   "dur": 505,
+   "cues": [
+    {
+     "text": "选中一条线，从驱动端出发。",
+     "en": "Pick a net at its driver.",
+     "start": 65,
+     "end": 232
+    },
+    {
+     "text": "经过过孔换层，再沿另一方向，",
+     "en": "A via changes layers and the route turns",
+     "start": 232,
+     "end": 415
+    },
+    {
+     "text": "到达接收端。",
+     "en": "toward the receiving pin.",
+     "start": 415,
+     "end": 487
+    }
+   ]
+  },
+  {
+   "name": "fabricate",
+   "at": 8407,
+   "dur": 557,
+   "cues": [
+    {
+     "text": "制造时，光先在胶里写下图形。",
+     "en": "Light patterns the resist.",
+     "start": 50,
+     "end": 229
+    },
+    {
+     "text": "显影把窗口打开，",
+     "en": "Development opens windows.",
+     "start": 229,
+     "end": 358
+    },
+    {
+     "text": "刻蚀再把图形转移到下面的材料里。",
+     "en": "Etching transfers that pattern into the material below.",
+     "start": 358,
+     "end": 538
+    }
+   ]
+  },
+  {
+   "name": "polish",
+   "at": 8964,
+   "dur": 529,
+   "cues": [
+    {
+     "text": "沟槽填满铜以后，表面还连成一片。",
+     "en": "After filling the trenches, copper still bridges the surface.",
+     "start": 74,
+     "end": 264
+    },
+    {
+     "text": "磨去多余的金属，两根导线才真正分开。",
+     "en": "Polish away the excess to isolate the lines.",
+     "start": 264,
+     "end": 510
+    }
+   ]
+  },
+  {
+   "name": "assembly",
+   "at": 9493,
+   "dur": 596,
+   "cues": [
+    {
+     "text": "最后，给这道加法写三条指令。",
+     "en": "Write three instructions for our addition.",
+     "start": 75,
+     "end": 252
+    },
+    {
+     "text": "前两条装入 7 和 5。",
+     "en": "The first two load 7 and 5.",
+     "start": 252,
+     "end": 403
+    },
+    {
+     "text": "第三条，指定相加的寄存器。",
+     "en": "The third names the registers to add.",
+     "start": 403,
+     "end": 577
+    }
+   ]
+  },
+  {
+   "name": "binary",
+   "at": 10089,
+   "dur": 481,
+   "cues": [
+    {
+     "text": "这 32 个 0 和 1 告诉处理器，",
+     "en": "These 32 bits tell the processor",
+     "start": 44,
+     "end": 208
+    },
+    {
+     "text": "读哪两个寄存器，做什么运算，",
+     "en": "which registers to read, what to compute",
+     "start": 208,
+     "end": 370
+    },
+    {
+     "text": "又把结果写到哪里。",
+     "en": "and where to write the result.",
+     "start": 370,
+     "end": 460
+    }
+   ]
+  },
+  {
+   "name": "forward",
+   "at": 10570,
+   "dur": 481,
+   "cues": [
+    {
+     "text": "译码时读到的数，竟然还是 0。",
+     "en": "The values read in decode are both still zero.",
+     "start": 62,
+     "end": 231
+    },
+    {
+     "text": "到了执行级，旁路及时送来了 7 和 5。",
+     "en": "Forwarding delivers 7 and 5 to execute just in time.",
+     "start": 231,
+     "end": 464
+    }
+   ]
+  },
+  {
+   "name": "bit",
+   "at": 11051,
+   "dur": 610,
+   "cues": [
+    {
+     "text": "选中第 2 位，从 0 开始数。",
+     "en": "Select bit 2, counting from zero.",
+     "start": 62,
+     "end": 234
+    },
+    {
+     "text": "两个输入都是 1，低位又送来一个进位。",
+     "en": "The inputs are both one and a carry comes in.",
+     "start": 234,
+     "end": 417
+    },
+    {
+     "text": "所以这一位写 1，继续进 1。",
+     "en": "This column writes one and carries another one.",
+     "start": 417,
+     "end": 590
+    }
+   ]
+  },
+  {
+   "name": "switch",
+   "at": 11661,
+   "dur": 464,
+   "cues": [
+    {
+     "text": "点开求和的异或门。",
+     "en": "Open the XOR gate that produces the sum.",
+     "start": 21,
+     "end": 140
+    },
+    {
+     "text": "刚才看到的那一位，就由眼前这些开关共同决定。",
+     "en": "These switches determine that bit together.",
+     "start": 140,
+     "end": 419
+    }
+   ]
+  },
+  {
+   "name": "result",
+   "at": 12125,
+   "dur": 514,
+   "cues": [
+    {
+     "text": "第 7 拍，结果写回。",
+     "en": "Cycle 7 writes the result back.",
+     "start": 37,
+     "end": 176
+    },
+    {
+     "text": "12。",
+     "en": "Twelve.",
+     "start": 176,
+     "end": 229
+    },
+    {
+     "text": "换掉任意一个输入，你就能亲手再走一遍这条路。",
+     "en": "Change either input to take the journey again.",
+     "start": 229,
+     "end": 497
+    }
+   ]
+  },
+  {
+   "name": "end",
+   "at": 12639,
+   "dur": 330,
+   "cues": []
+  }
+ ],
+ "trailer": [
+  {
+   "name": "question",
+   "at": 0,
+   "dur": 240,
+   "fromFrame": 0,
+   "tag": null,
+   "cues": []
+  },
+  {
+   "name": "home",
+   "at": 240,
+   "dur": 210,
+   "fromFrame": 23,
+   "tag": null,
+   "cues": []
+  },
+  {
+   "name": "lattice",
+   "at": 450,
+   "dur": 210,
+   "fromFrame": 45,
+   "tag": "Four bonds.",
+   "cues": []
+  },
+  {
+   "name": "junction",
+   "at": 660,
+   "dur": 210,
+   "fromFrame": 313,
+   "tag": null,
+   "cues": []
+  },
+  {
+   "name": "mos",
+   "at": 870,
+   "dur": 210,
+   "fromFrame": 133,
+   "tag": null,
+   "cues": []
+  },
+  {
+   "name": "gates",
+   "at": 1080,
+   "dur": 150,
+   "fromFrame": 308,
+   "tag": "One switch.",
+   "cues": []
+  },
+  {
+   "name": "xor",
+   "at": 1230,
+   "dur": 150,
+   "fromFrame": 103,
+   "tag": null,
+   "cues": []
+  },
+  {
+   "name": "cell",
+   "at": 1380,
+   "dur": 180,
+   "fromFrame": 56,
+   "tag": "Many paths.",
+   "cues": []
+  },
+  {
+   "name": "alu",
+   "at": 1560,
+   "dur": 120,
+   "fromFrame": 362,
+   "tag": null,
+   "cues": []
+  },
+  {
+   "name": "cpu",
+   "at": 1680,
+   "dur": 180,
+   "fromFrame": 188,
+   "tag": null,
+   "cues": []
+  },
+  {
+   "name": "cache",
+   "at": 1860,
+   "dur": 150,
+   "fromFrame": 298,
+   "tag": null,
+   "cues": []
+  },
+  {
+   "name": "bento",
+   "at": 2010,
+   "dur": 150,
+   "fromFrame": 0,
+   "tag": null,
+   "cues": []
+  },
+  {
+   "name": "silicon",
+   "at": 2160,
+   "dur": 180,
+   "fromFrame": 48,
+   "tag": "Inside the die.",
+   "cues": []
+  },
+  {
+   "name": "city",
+   "at": 2340,
+   "dur": 150,
+   "fromFrame": 203,
+   "tag": null,
+   "cues": []
+  },
+  {
+   "name": "route",
+   "at": 2490,
+   "dur": 120,
+   "fromFrame": 111,
+   "tag": null,
+   "cues": []
+  },
+  {
+   "name": "fabricate",
+   "at": 2610,
+   "dur": 150,
+   "fromFrame": 295,
+   "tag": null,
+   "cues": []
+  },
+  {
+   "name": "pack",
+   "at": 2760,
+   "dur": 90,
+   "fromFrame": 185,
+   "tag": null,
+   "cues": []
+  },
+  {
+   "name": "bit",
+   "at": 2850,
+   "dur": 105,
+   "fromFrame": 292,
+   "tag": null,
+   "cues": []
+  },
+  {
+   "name": "switch",
+   "at": 2955,
+   "dur": 105,
+   "fromFrame": 213,
+   "tag": null,
+   "cues": []
+  },
+  {
+   "name": "result",
+   "at": 3060,
+   "dur": 180,
+   "fromFrame": 53,
+   "tag": null,
+   "cues": []
+  },
+  {
+   "name": "end",
+   "at": 3240,
+   "dur": 360,
+   "fromFrame": 0,
+   "tag": null,
+   "cues": []
+  }
+ ]
+}

@@ -1,0 +1,719 @@
+{
+  "started": "2026-12-20T04:22:09.687Z",
+  "checks": [
+    "Home, chapter atlas and keyboard search",
+    "All 12 journey levels, bit/gate/device selection, x3 = 12",
+    "Editable inputs, wrap, signed interpretation, range rejection and negative operand",
+    "Actual CSV and VCD downloads",
+    "Reset, chapter progress, quality persistence, language and help",
+    "Nine chapter workspaces rendered, en",
+    "Nine chapter workspaces rendered, zh",
+    "Model parameter survives navigation",
+    "Experiment library, standard-cell camera, pause and cinema",
+    "Every experiment: bilingual goal, steps, data and visible stage"
+  ],
+  "errors": [],
+  "chapters": [
+    {
+      "ch": 1,
+      "lang": "en",
+      "scene": {
+        "calls": 11,
+        "triangles": 490760,
+        "width": 1002,
+        "height": 461,
+        "geometries": 8
+      },
+      "rows": 115,
+      "over": []
+    },
+    {
+      "ch": 2,
+      "lang": "en",
+      "scene": {
+        "calls": 88,
+        "triangles": 69772,
+        "width": 1002,
+        "height": 461,
+        "geometries": 53
+      },
+      "rows": 207,
+      "over": []
+    },
+    {
+      "ch": 3,
+      "lang": "en",
+      "scene": null,
+      "rows": 5,
+      "over": []
+    },
+    {
+      "ch": 4,
+      "lang": "en",
+      "scene": null,
+      "rows": 9,
+      "over": []
+    },
+    {
+      "ch": 5,
+      "lang": "en",
+      "scene": null,
+      "rows": 7,
+      "over": []
+    },
+    {
+      "ch": 6,
+      "lang": "en",
+      "scene": null,
+      "rows": 54,
+      "over": []
+    },
+    {
+      "ch": 7,
+      "lang": "en",
+      "scene": {
+        "calls": 70,
+        "triangles": 341974,
+        "width": 1002,
+        "height": 627,
+        "geometries": 49
+      },
+      "rows": 1484,
+      "over": []
+    },
+    {
+      "ch": 8,
+      "lang": "en",
+      "scene": {
+        "calls": 10,
+        "triangles": 9224,
+        "width": 1002,
+        "height": 590,
+        "geometries": 5
+      },
+      "rows": 240,
+      "over": []
+    },
+    {
+      "ch": 9,
+      "lang": "en",
+      "scene": null,
+      "rows": 1383,
+      "over": []
+    },
+    {
+      "ch": 1,
+      "lang": "zh",
+      "scene": {
+        "calls": 11,
+        "triangles": 490760,
+        "width": 1436,
+        "height": 666,
+        "geometries": 8
+      },
+      "rows": 115,
+      "over": []
+    },
+    {
+      "ch": 2,
+      "lang": "zh",
+      "scene": {
+        "calls": 88,
+        "triangles": 69772,
+        "width": 1436,
+        "height": 666,
+        "geometries": 53
+      },
+      "rows": 207,
+      "over": []
+    },
+    {
+      "ch": 3,
+      "lang": "zh",
+      "scene": null,
+      "rows": 5,
+      "over": []
+    },
+    {
+      "ch": 4,
+      "lang": "zh",
+      "scene": null,
+      "rows": 9,
+      "over": []
+    },
+    {
+      "ch": 5,
+      "lang": "zh",
+      "scene": null,
+      "rows": 7,
+      "over": []
+    },
+    {
+      "ch": 6,
+      "lang": "zh",
+      "scene": null,
+      "rows": 54,
+      "over": []
+    },
+    {
+      "ch": 7,
+      "lang": "zh",
+      "scene": {
+        "calls": 70,
+        "triangles": 341974,
+        "width": 1436,
+        "height": 899,
+        "geometries": 49
+      },
+      "rows": 1484,
+      "over": []
+    },
+    {
+      "ch": 8,
+      "lang": "zh",
+      "scene": {
+        "calls": 10,
+        "triangles": 9224,
+        "width": 1436,
+        "height": 870,
+        "geometries": 5
+      },
+      "rows": 240,
+      "over": []
+    },
+    {
+      "ch": 9,
+      "lang": "zh",
+      "scene": null,
+      "rows": 1383,
+      "over": []
+    }
+  ],
+  "labs": [
+    {
+      "id": "si-bonds",
+      "stepCount": 3,
+      "goal": [
+        "找到体内硅原子的四个最近邻，并分辨表面裁切。",
+        "Find four nearest neighbors in the bulk and distinguish the cropped boundary."
+      ],
+      "rows": 153,
+      "stageHeight": 495
+    },
+    {
+      "id": "si-doping",
+      "stepCount": 3,
+      "goal": [
+        "验证载流子浓度的乘积，并确认多数载流子的类别。",
+        "Verify the carrier product and identify the majority carrier."
+      ],
+      "rows": 153,
+      "stageHeight": 495
+    },
+    {
+      "id": "pn-bias",
+      "stepCount": 3,
+      "goal": [
+        "用反偏与正偏解释耗尽区和结电容的相反变化。",
+        "Relate depletion width and junction capacitance under opposite biases."
+      ],
+      "rows": 115,
+      "stageHeight": 495
+    },
+    {
+      "id": "pn-shape",
+      "stepCount": 3,
+      "goal": [
+        "以 10∶1 的掺杂比检验耗尽区中的电荷平衡。",
+        "Check charge balance with a 10:1 doping ratio."
+      ],
+      "rows": 115,
+      "stageHeight": 495
+    },
+    {
+      "id": "si-heat",
+      "stepCount": 3,
+      "goal": [
+        "量化升温对本征浓度及带隙的影响。",
+        "Quantify how heating changes intrinsic concentration and bandgap."
+      ],
+      "rows": 153,
+      "stageHeight": 495
+    },
+    {
+      "id": "mos-threshold",
+      "stepCount": 3,
+      "goal": [
+        "确定反型沟道开始承载电流的条件。",
+        "Find when the inversion channel begins to carry current."
+      ],
+      "rows": 206,
+      "stageHeight": 495
+    },
+    {
+      "id": "mos-pinch",
+      "stepCount": 3,
+      "goal": [
+        "将输出曲线的拐点与漏端反型电荷消失联系起来。",
+        "Connect the knee of the output curve with pinch-off at the drain."
+      ],
+      "rows": 207,
+      "stageHeight": 495
+    },
+    {
+      "id": "mos-polarity",
+      "stepCount": 3,
+      "goal": [
+        "区分约定电流、载流子方向和端口符号。",
+        "Distinguish terminal signs, conventional current and carrier motion."
+      ],
+      "rows": 207,
+      "stageHeight": 495
+    },
+    {
+      "id": "mos-stack",
+      "stepCount": 3,
+      "goal": [
+        "比较平面栅、三面栅和环绕栅的几何差异。",
+        "Compare planar, tri-gate and gate-all-around geometries."
+      ],
+      "rows": 207,
+      "stageHeight": 495
+    },
+    {
+      "id": "mos-thermal",
+      "stepCount": 3,
+      "goal": [
+        "量化迁移率和 W/L 对同一工作点的影响。",
+        "Quantify the effect of mobility and W/L at fixed bias."
+      ],
+      "rows": 207,
+      "stageHeight": 495
+    },
+    {
+      "id": "cmos-xor",
+      "stepCount": 2,
+      "goal": [
+        "验证异或门只在两输入不同时上拉。",
+        "Verify that XOR pulls high only for unequal inputs."
+      ],
+      "rows": 5,
+      "stageHeight": 689
+    },
+    {
+      "id": "cmos-vtc",
+      "stepCount": 2,
+      "goal": [
+        "从电压传输曲线读出输入判据，观察器件强度比对翻转点的影响。",
+        "Read input limits from the VTC and test how the strength ratio shifts the trip point."
+      ],
+      "rows": 386,
+      "stageHeight": 689
+    },
+    {
+      "id": "cmos-tg",
+      "stepCount": 2,
+      "goal": [
+        "区分传输门输出的 0 与高阻态 Z。",
+        "Distinguish a driven zero from a floating output."
+      ],
+      "rows": 5,
+      "stageHeight": 689
+    },
+    {
+      "id": "cmos-cell",
+      "stepCount": 2,
+      "goal": [
+        "在同一 NAND 网络上对应扩散区、栅极、接触孔和金属走线。",
+        "Map diffusion, gates, contacts and metals in one NAND network."
+      ],
+      "rows": 5,
+      "stageHeight": 689
+    },
+    {
+      "id": "cmos-power",
+      "stepCount": 2,
+      "goal": [
+        "判断负载电容翻倍对动态功耗与 RC 延迟的影响。",
+        "Predict changes in switching power and RC delay when load doubles."
+      ],
+      "rows": 3,
+      "stageHeight": 689
+    },
+    {
+      "id": "dig-add",
+      "stepCount": 2,
+      "goal": [
+        "从 ALU 下探到独立的晶体管开关，验证同一个求和位。",
+        "Follow a sum bit from the ALU down to its transistor network."
+      ],
+      "rows": 9,
+      "stageHeight": 689
+    },
+    {
+      "id": "dig-overflow",
+      "stepCount": 2,
+      "goal": [
+        "区分无符号进位 C 与补码溢出 V。",
+        "Distinguish unsigned carry C from signed overflow V."
+      ],
+      "rows": 9,
+      "stageHeight": 689
+    },
+    {
+      "id": "dig-carry",
+      "stepCount": 2,
+      "goal": [
+        "比较 16 位行波进位和并行前缀进位的逻辑深度。",
+        "Compare structural depth in ripple and parallel-prefix 16-bit adders."
+      ],
+      "rows": 17,
+      "stageHeight": 689
+    },
+    {
+      "id": "dig-shift",
+      "stepCount": 2,
+      "goal": [
+        "对比算术右移与逻辑右移的高位填充。",
+        "Compare leading bits in arithmetic and logical right shifts."
+      ],
+      "rows": 4,
+      "stageHeight": 689
+    },
+    {
+      "id": "dig-register",
+      "stepCount": 2,
+      "goal": [
+        "观察上升沿对寄存器写使能和输入的采样。",
+        "Watch a rising edge sample register data and enable."
+      ],
+      "rows": 2,
+      "stageHeight": 689
+    },
+    {
+      "id": "dig-fsm",
+      "stepCount": 2,
+      "goal": [
+        "用有限状态机检测可重叠的 1011。",
+        "Detect overlapping 1011 patterns with a finite state machine."
+      ],
+      "rows": 2,
+      "stageHeight": 689
+    },
+    {
+      "id": "dig-codec",
+      "stepCount": 2,
+      "goal": [
+        "理解多路同时有效时优先编码器的选择规则。",
+        "Understand a priority encoder with several asserted inputs."
+      ],
+      "rows": 2,
+      "stageHeight": 689
+    },
+    {
+      "id": "cpu-load",
+      "stepCount": 3,
+      "goal": [
+        "解释为何 LW 后的 ADD 需要停一拍，而下一条 SUB 可以旁路。",
+        "Explain the one-cycle interlock before ADD and the bypass into SUB."
+      ],
+      "rows": 1,
+      "stageHeight": 689
+    },
+    {
+      "id": "cpu-flush",
+      "stepCount": 3,
+      "goal": [
+        "跟踪两条错误路径指令被取消，验证存储器没有被污染。",
+        "Watch two wrong-path instructions get squashed before either can change state."
+      ],
+      "rows": 1,
+      "stageHeight": 689
+    },
+    {
+      "id": "cpu-fib",
+      "stepCount": 2,
+      "goal": [
+        "观察循环携带的依赖关系，生成 F₁ 到 F₁₀。",
+        "Track loop-carried dependencies while generating F₁ through F₁₀."
+      ],
+      "rows": 1,
+      "stageHeight": 689
+    },
+    {
+      "id": "cpu-sum",
+      "stepCount": 2,
+      "goal": [
+        "通过调整调度消除每轮一次的加载停顿。",
+        "Remove a load-use stall per iteration by rescheduling instructions."
+      ],
+      "rows": 1,
+      "stageHeight": 689
+    },
+    {
+      "id": "cpu-sort",
+      "stepCount": 2,
+      "goal": [
+        "用有符号比较和条件存储对六个字进行原地排序。",
+        "Sort six words in place with signed comparisons and conditional stores."
+      ],
+      "rows": 1,
+      "stageHeight": 689
+    },
+    {
+      "id": "cpu-branch",
+      "stepCount": 2,
+      "goal": [
+        "理解同一位模式在 BLT 和 BLTU 中的不同含义。",
+        "Interpret one bit pattern under BLT and BLTU."
+      ],
+      "rows": 1,
+      "stageHeight": 689
+    },
+    {
+      "id": "cpu-matrix",
+      "stepCount": 2,
+      "goal": [
+        "用地址步长和重复加法计算两个矩阵的乘积。",
+        "Compute a matrix product with strided addressing and repeated addition."
+      ],
+      "rows": 1,
+      "stageHeight": 689
+    },
+    {
+      "id": "cpu-call",
+      "stepCount": 2,
+      "goal": [
+        "检查链接寄存器与 JALR 目标地址的低位处理。",
+        "Inspect the link register and how JALR treats the low target bit."
+      ],
+      "rows": 1,
+      "stageHeight": 689
+    },
+    {
+      "id": "mem-row",
+      "stepCount": 2,
+      "goal": [
+        "在 16 B 的缓存行内复用四个相邻字。",
+        "Reuse four adjacent words per 16 B line."
+      ],
+      "rows": 1,
+      "stageHeight": 689
+    },
+    {
+      "id": "mem-column",
+      "stepCount": 2,
+      "goal": [
+        "追踪 64 B 跨步如何破坏小容量 L1 中的空间局部性。",
+        "Trace how a 64 B stride loses locality in a small L1."
+      ],
+      "rows": 1,
+      "stageHeight": 689
+    },
+    {
+      "id": "mem-hot",
+      "stepCount": 2,
+      "goal": [
+        "四个字重复访问，区分冷缺失与命中。",
+        "Distinguish a cold miss from repeated hits on four words."
+      ],
+      "rows": 1,
+      "stageHeight": 689
+    },
+    {
+      "id": "mem-conflict",
+      "stepCount": 2,
+      "goal": [
+        "固定总容量，消除两个地址交替导致的冲突缺失。",
+        "Eliminate conflict misses between alternating addresses without increasing capacity."
+      ],
+      "rows": 1,
+      "stageHeight": 689
+    },
+    {
+      "id": "mem-write",
+      "stepCount": 2,
+      "goal": [
+        "跟踪写回数据从 L1 逐层到达主存。",
+        "Trace a dirty line from L1 down to main memory."
+      ],
+      "rows": 1,
+      "stageHeight": 689
+    },
+    {
+      "id": "mem-policy",
+      "stepCount": 2,
+      "goal": [
+        "用同一条轨迹区分最近最少使用与先进先出。",
+        "Separate recency from insertion order on the same trace."
+      ],
+      "rows": 1,
+      "stageHeight": 689
+    },
+    {
+      "id": "mem-cpu",
+      "stepCount": 2,
+      "goal": [
+        "重放第 5 章冒泡排序的真实数据访问流。",
+        "Replay the actual data accesses of the chapter 5 bubble sort."
+      ],
+      "rows": 1,
+      "stageHeight": 689
+    },
+    {
+      "id": "city-route",
+      "stepCount": 2,
+      "goal": [
+        "从驱动端 Y 追踪到接收端 A，辨认拐角过孔。",
+        "Trace output Y to input A through a turn via."
+      ],
+      "rows": 1484,
+      "stageHeight": 689
+    },
+    {
+      "id": "city-grid",
+      "stepCount": 2,
+      "goal": [
+        "区分供电网格和等长时钟树。",
+        "Distinguish a supply mesh from a balanced clock tree."
+      ],
+      "rows": 1484,
+      "stageHeight": 689
+    },
+    {
+      "id": "city-heat",
+      "stepCount": 2,
+      "goal": [
+        "观察容量对超限区域数的影响。",
+        "Measure how track capacity affects overflow."
+      ],
+      "rows": 2324,
+      "stageHeight": 689
+    },
+    {
+      "id": "city-cell",
+      "stepCount": 2,
+      "goal": [
+        "从芯片定位一个反相器，核对其输出和导通的器件。",
+        "Locate an inverter and match its output to the conducting device."
+      ],
+      "rows": 1484,
+      "stageHeight": 689
+    },
+    {
+      "id": "city-cut",
+      "stepCount": 2,
+      "goal": [
+        "通过裁切面理解金属堆叠和过孔。",
+        "Use the cut plane to identify tracks and vias."
+      ],
+      "rows": 1484,
+      "stageHeight": 689
+    },
+    {
+      "id": "fab-window",
+      "stepCount": 2,
+      "goal": [
+        "区分光刻胶中的图形与氧化层的真实开口。",
+        "Distinguish a resist pattern from an etched opening."
+      ],
+      "rows": 240,
+      "stageHeight": 652
+    },
+    {
+      "id": "fab-cmp",
+      "stepCount": 2,
+      "goal": [
+        "观察 CMP 如何移除跨越介质表面的铜。",
+        "See how CMP removes the film bridging two lines."
+      ],
+      "rows": 240,
+      "stageHeight": 652
+    },
+    {
+      "id": "fab-yield",
+      "stepCount": 2,
+      "goal": [
+        "在相同缺陷密度下，比较不同裸片尺寸的有效产出。",
+        "Compare good die counts at equal defect density."
+      ],
+      "rows": 240,
+      "stageHeight": 652
+    },
+    {
+      "id": "fab-package",
+      "stepCount": 2,
+      "goal": [
+        "识别切割道、基板、焊球与散热盖。",
+        "Recognize streets, substrate, solder balls and lid."
+      ],
+      "rows": 240,
+      "stageHeight": 652
+    },
+    {
+      "id": "journey-add",
+      "stepCount": 2,
+      "goal": [
+        "从一条 ADD 指令检查到实际决定结果的晶体管。",
+        "Inspect ADD all the way down to its switches."
+      ],
+      "rows": 1383,
+      "stageHeight": 652
+    },
+    {
+      "id": "journey-carry",
+      "stepCount": 2,
+      "goal": [
+        "解释为什么 255 加 1 的低八位全为零。",
+        "Explain why the low byte of 255 plus 1 is zero."
+      ],
+      "rows": 1383,
+      "stageHeight": 652
+    },
+    {
+      "id": "journey-overflow",
+      "stepCount": 2,
+      "goal": [
+        "区分有符号溢出与无符号进位。",
+        "Distinguish signed overflow from unsigned carry."
+      ],
+      "rows": 1384,
+      "stageHeight": 652
+    }
+  ],
+  "screens": [
+    "journey-00",
+    "journey-01",
+    "journey-02",
+    "journey-03",
+    "journey-04",
+    "journey-05",
+    "journey-06",
+    "journey-07",
+    "journey-08",
+    "journey-09",
+    "journey-10",
+    "journey-11",
+    "en-1",
+    "en-2",
+    "en-3",
+    "en-4",
+    "en-5",
+    "en-6",
+    "en-7",
+    "en-8",
+    "en-9",
+    "zh-1",
+    "zh-2",
+    "zh-3",
+    "zh-4",
+    "zh-5",
+    "zh-6",
+    "zh-7",
+    "zh-8",
+    "zh-9",
+    "inverter"
+  ],
+  "experimentCount": 49,
+  "finished": "2026-12-20T04:23:33.919Z"
+}

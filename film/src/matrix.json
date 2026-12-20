@@ -1,0 +1,38 @@
+[
+  {
+    "accesses": 256,
+    "cycles": 6528,
+    "hits": 192,
+    "misses": 64,
+    "hitRate": 0.75,
+    "missRate": 0.25,
+    "amat": 25.5,
+    "l2Hits": 0,
+    "l2Misses": 64,
+    "l2HitRate": 0,
+    "replacements": 48,
+    "writebacks": 0,
+    "l2Replacements": 0,
+    "l2Writebacks": 0,
+    "ramReads": 64,
+    "ramWrites": 0
+  },
+  {
+    "accesses": 256,
+    "cycles": 8064,
+    "hits": 0,
+    "misses": 256,
+    "hitRate": 0,
+    "missRate": 1,
+    "amat": 31.5,
+    "l2Hits": 192,
+    "l2Misses": 64,
+    "l2HitRate": 0.75,
+    "replacements": 240,
+    "writebacks": 0,
+    "l2Replacements": 0,
+    "l2Writebacks": 0,
+    "ramReads": 64,
+    "ramWrites": 0
+  }
+]

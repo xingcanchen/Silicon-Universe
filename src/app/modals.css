@@ -1,0 +1,42 @@
+.su-overlay{position:absolute;inset:0;display:grid;place-items:center;background:#020811ad;backdrop-filter:blur(14px);z-index:100;padding:4vh 20px}
+.su-modal{display:flex;flex-direction:column;width:min(550px,92vw);max-height:90vh;border:1px solid #334659;border-radius:17px;background:linear-gradient(145deg,#13202e,#0d1520 70%);box-shadow:0 28px 90px #0009;outline:none!important;overflow:hidden;animation:suEnter .18s ease-out}
+@keyframes suEnter{from{opacity:.3;transform:translateY(7px)}to{opacity:1;transform:none}}
+.su-modal .modal-head{padding:17px 23px;border-bottom:1px solid var(--line)}
+.modal-head .row{gap:12px}.modal-head svg{color:var(--blue)}.modal-head h2{font-size:1.26rem}
+.modal-body{padding:22px 24px;overflow:auto;min-height:0}
+.modal-atlas{width:min(1180px,90vw)}
+.su-atlas{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.su-atlas>button{display:flex;gap:11px;align-items:center;text-align:left;background:#0e1926;border:1px solid #2b3a4d;border-radius:12px;padding:clamp(12px,1.45vw,24px) 16px}
+.su-atlas>button:hover{background:#182b42;border-color:#4a719b}
+.atlas-card-art{width:28%;flex-shrink:0}.atlas-card-art svg{width:120%;margin-left:-10%}
+.atlas-desc{flex:1;min-width:0}
+.atlas-desc .between{color:#7fa5d1;font-size:.85rem;letter-spacing:.07em}
+.atlas-desc h3{font-size:1.13rem;margin:.5em 0}
+.atlas-desc p,.su-liblist p,.su-help p{font-size:.94rem;color:#9fb4c9;line-height:1.65}
+.atlas-status{margin-top:12px;color:#88bfef;font-size:.85rem}
+.modal-progress,.modal-help{width:min(640px,94vw)}
+.modal-library,.modal-presets,.modal-search{width:min(770px,91vw)}
+.modal-library .modal-body,.modal-presets .modal-body,.modal-search .modal-body{display:flex;flex-direction:column;overflow:hidden}
+.su-library{display:flex;flex-direction:column;gap:16px;min-height:0}
+.su-searchbox{display:flex;gap:11px;align-items:center;background:#08121f;padding:7px 15px;border:1px solid #384f68;border-radius:9px;color:#9ab6cf}
+.su-searchbox:focus-within{border-color:#669ed4}
+.su-searchbox input:not([type=range]){background:transparent;border:0;outline:none;padding:5px 0;color:#e3eef9;flex:1;font-size:1.05rem}
+.su-pills{gap:6px}.su-pills button{font-size:.87rem;border-radius:6px;color:#a9bcd2;padding:5px 8px}.su-pills button.on{background:#254969;border-color:#416b91;color:#d2edff}
+.su-liblist{min-height:0;max-height:59vh;overflow:auto;padding-right:5px}
+.su-liblist>button,.su-export>button{display:flex;align-items:center;text-align:left;width:100%;gap:15px;border:1px solid transparent;padding:13px 14px;background:transparent;border-bottom-color:#223347;border-radius:6px}
+.su-liblist button.keysel{background:#192e45;border-color:#335476}
+.su-liblist>button>div,.su-export>button>span{flex:1}.su-liblist .mono{font-size:.85rem;color:#84aed6}
+.su-liblist p{margin-top:4px}
+.su-listicon{display:grid;place-items:center;border-radius:8px;flex-shrink:0;width:34px;height:34px;color:var(--blue);background:#21354c}
+.su-export>button{border:1px solid #2f4155;background:#121f2e;border-radius:9px}
+.su-export>button>svg{color:var(--blue)}
+.su-export small{display:block;margin-top:4px;color:#a1b8cc}
+.su-progress .su-proglink{border:0;background:none;display:flex;align-items:center;gap:14px;padding:6px 0}
+.su-proglink .mono{color:var(--blue)}.su-progress .su-btn{min-width:90px}
+.su-track{border-radius:3px;height:4px;background:#263749;position:relative}
+.su-track i{display:block;border-radius:3px;height:100%;background:var(--cyan);transition:width .24s}
+.su-note{padding:14px;background:#0b1522;border:1px solid var(--line);border-radius:8px}
+.su-note p{margin-top:5px}.su-keys{display:grid;grid-template-columns:1fr 1fr;gap:10px 22px}.su-keys .between{font-size:.93rem;color:#bfd2e6}
+.su-help h3{font-size:1.04rem;margin-top:6px}.su-settings,.su-progress,.su-help{gap:15px}.su-rule{height:1px;background:var(--line)}
+@media(max-height:780px){.modal-head{padding-block:10px!important}.modal-body{padding:16px}.atlas-status{display:none}.su-atlas>button{padding:10px}.su-atlas{gap:9px}.su-progress{gap:10px}}
+

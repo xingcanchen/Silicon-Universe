@@ -1,0 +1,43 @@
+{
+  "Demo": {
+    "frames": 12969,
+    "LUFS": -14.3,
+    "peak_dBTP": -3.5,
+    "range_LU": 3.7,
+    "darkestMean8": 0.0,
+    "brightestMean8": 115.82,
+    "blackRun": {
+      "frames": 5,
+      "atSecond": 114.317
+    },
+    "exactRepeatedRun": {
+      "frames": 2,
+      "atSecond": 114.317
+    },
+    "stillRun": {
+      "frames": 122,
+      "atSecond": 120.95
+    },
+    "bilingualCues": 66
+  },
+  "60s": {
+    "frames": 3600,
+    "LUFS": -16.0,
+    "peak_dBTP": -2.5,
+    "range_LU": 2.9,
+    "darkestMean8": 0.0,
+    "brightestMean8": 121.12,
+    "blackRun": {
+      "frames": 4,
+      "atSecond": 33.5
+    },
+    "exactRepeatedRun": {
+      "frames": 1,
+      "atSecond": 33.5
+    },
+    "stillRun": {
+      "frames": 60,
+      "atSecond": 34.983
+    }
+  }
+}

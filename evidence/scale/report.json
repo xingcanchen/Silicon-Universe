@@ -1,0 +1,196 @@
+{
+  "records": [
+    {
+      "name": "package",
+      "expected": 0,
+      "actual": 0,
+      "labels": [
+        "SRAM 0",
+        "I/O pads"
+      ],
+      "pixels": 900,
+      "cell": [
+        "Cell",
+        230,
+        "INV_X1",
+        "Vector B"
+      ]
+    },
+    {
+      "name": "scale-1",
+      "expected": 1,
+      "actual": 1,
+      "labels": [
+        "SRAM 0",
+        "I/O pads"
+      ],
+      "pixels": 1466,
+      "cell": [
+        "Cell",
+        230,
+        "INV_X1",
+        "Vector B"
+      ]
+    },
+    {
+      "name": "scale-2",
+      "expected": 2,
+      "actual": 2,
+      "labels": [
+        "INV_X1 · U230"
+      ],
+      "pixels": 3312,
+      "cell": [
+        "Cell",
+        230,
+        "INV_X1",
+        "Vector B"
+      ]
+    },
+    {
+      "name": "scale-3",
+      "expected": 3,
+      "actual": 3,
+      "labels": [
+        "PMOS · ON",
+        "NMOS · OFF"
+      ],
+      "pixels": 3600,
+      "cell": [
+        "Cell",
+        230,
+        "INV_X1",
+        "Vector B"
+      ]
+    },
+    {
+      "name": "scale-4",
+      "expected": 4,
+      "actual": 4,
+      "labels": [
+        "PMOS · ON",
+        "NMOS · OFF"
+      ],
+      "pixels": 3600,
+      "cell": [
+        "Cell",
+        230,
+        "INV_X1",
+        "Vector B"
+      ]
+    },
+    {
+      "name": "return",
+      "expected": 0,
+      "actual": 0,
+      "labels": [
+        "SRAM 0",
+        "SRAM 1",
+        "Control",
+        "I/O bridge",
+        "ALU 2",
+        "SRAM 2",
+        "SRAM 3"
+      ],
+      "pixels": 896,
+      "cell": [
+        "Cell",
+        230,
+        "INV_X1",
+        "Vector B"
+      ]
+    },
+    {
+      "name": "zoom-03",
+      "expected": null,
+      "actual": 1,
+      "labels": [],
+      "pixels": 3422,
+      "cell": [
+        "Cell",
+        230,
+        "INV_X1",
+        "Vector B"
+      ]
+    },
+    {
+      "name": "zoom-05",
+      "expected": null,
+      "actual": 2,
+      "labels": [
+        "INV_X1 · U898"
+      ],
+      "pixels": 3600,
+      "cell": [
+        "Cell",
+        898,
+        "INV_X1",
+        "ALU 1"
+      ]
+    },
+    {
+      "name": "zoom-07",
+      "expected": null,
+      "actual": 3,
+      "labels": [
+        "PMOS · OFF",
+        "NMOS · ON"
+      ],
+      "pixels": 2821,
+      "cell": [
+        "Cell",
+        898,
+        "INV_X1",
+        "ALU 1"
+      ]
+    },
+    {
+      "name": "zoom-09",
+      "expected": null,
+      "actual": 3,
+      "labels": [
+        "PMOS · OFF",
+        "NMOS · ON"
+      ],
+      "pixels": 2894,
+      "cell": [
+        "Cell",
+        898,
+        "INV_X1",
+        "ALU 1"
+      ]
+    },
+    {
+      "name": "zoom-11",
+      "expected": 4,
+      "actual": 4,
+      "labels": [
+        "PMOS · OFF",
+        "NMOS · ON"
+      ],
+      "pixels": 3141,
+      "cell": [
+        "Cell",
+        898,
+        "INV_X1",
+        "ALU 1"
+      ]
+    },
+    {
+      "name": "close",
+      "expected": 4,
+      "actual": 4,
+      "labels": [
+        "NMOS · ON"
+      ],
+      "pixels": 3451,
+      "cell": [
+        "Cell",
+        898,
+        "INV_X1",
+        "ALU 1"
+      ]
+    }
+  ],
+  "issues": []
+}

@@ -1,0 +1,361 @@
+[
+  {
+    "id": "question",
+    "voice": "七加五，等于十二。这个答案，你可能脱口而出。可是一块硅，又是怎样算出它的呢？",
+    "zh": [
+      "七加五，等于十二。",
+      "这个答案，你可能脱口而出。",
+      "可是一块硅，又是怎样算出它的呢？"
+    ],
+    "en": [
+      "Seven plus five is twelve.",
+      "You can probably answer without thinking.",
+      "How does a piece of silicon do it?"
+    ],
+    "source": "type"
+  },
+  {
+    "id": "home",
+    "voice": "打开硅基宇宙。转动眼前的芯片，选一个入口，我们从最小的结构看起。",
+    "zh": [
+      "打开硅基宇宙。",
+      "转动眼前的芯片，选一个入口。",
+      "我们从最小的结构看起。"
+    ],
+    "en": [
+      "Welcome to Silicon Universe.",
+      "Rotate the chip and choose a starting point.",
+      "Let’s begin at the smallest scale."
+    ],
+    "source": "home"
+  },
+  {
+    "id": "lattice",
+    "voice": "晶体内部，一个硅原子和四个近邻形成共价键。转一下视角，就能看出这个四面体。",
+    "zh": [
+      "晶体内部，一个硅原子和四个近邻形成共价键。",
+      "转一下视角，就能看出这个四面体。"
+    ],
+    "en": [
+      "In bulk silicon, each atom bonds to four neighbors.",
+      "Orbit the lattice to see the tetrahedron."
+    ],
+    "source": "lattice"
+  },
+  {
+    "id": "junction",
+    "voice": "给结的两侧加上反向偏压，中间的耗尽区会变宽。再把偏压反过来，看势垒怎样降低。",
+    "zh": [
+      "给结的两侧加上反向偏压，",
+      "中间的耗尽区会变宽。",
+      "再把偏压反过来，看势垒怎样降低。"
+    ],
+    "en": [
+      "Apply reverse bias to the junction.",
+      "The depletion region widens.",
+      "Reverse the bias and watch the barrier fall."
+    ],
+    "source": "pn"
+  },
+  {
+    "id": "mos",
+    "voice": "现在，慢慢抬高栅极电压。越过阈值，沟道开始导电。下方的曲线记录了电流的变化。",
+    "zh": [
+      "现在，慢慢抬高栅极电压。",
+      "越过阈值，沟道开始导电。",
+      "下方的曲线记录了电流的变化。"
+    ],
+    "en": [
+      "Raise the gate voltage.",
+      "Above threshold the channel conducts.",
+      "The plots below show the change in current."
+    ],
+    "source": "mos"
+  },
+  {
+    "id": "gates",
+    "voice": "把器件拆开。栅极从覆盖一个平面，变成包住三个侧面，再到环绕每一片沟道。",
+    "zh": [
+      "把器件拆开。",
+      "栅极从覆盖一个平面，变成包住三个侧面，",
+      "再到环绕每一片沟道。"
+    ],
+    "en": [
+      "Separate the device layers.",
+      "The gate goes from a flat surface to three sides,",
+      "then wraps all the way around each sheet."
+    ],
+    "source": "gaa"
+  },
+  {
+    "id": "xor",
+    "voice": "两个输入，什么时候输出一？切换异或门的输入。只有两边不同，输出才会被拉高。",
+    "zh": [
+      "两个输入，什么时候输出 1？",
+      "切换异或门的输入。",
+      "只有两边不同，输出才会被拉高。"
+    ],
+    "en": [
+      "When does the output go high?",
+      "Toggle the two inputs of an XOR gate.",
+      "Only different inputs produce a one."
+    ],
+    "source": "xor"
+  },
+  {
+    "id": "cell",
+    "voice": "同一组开关，还可以换成三维视图。沿着金属线，就能找到接通的晶体管。",
+    "zh": [
+      "同一组开关，还可以换成三维视图。",
+      "沿着金属线，就能找到接通的晶体管。"
+    ],
+    "en": [
+      "Inspect a gate as a three-dimensional cell.",
+      "Follow the metal to the conducting transistors."
+    ],
+    "source": "cell"
+  },
+  {
+    "id": "alu",
+    "voice": "回到七加五。最低位的一加一，写下零，向左进一。下一位，还得算上这次进位。",
+    "zh": [
+      "回到 7 + 5。",
+      "最低位的 1 加 1，写下 0，向左进 1。",
+      "下一位，还得算上这次进位。"
+    ],
+    "en": [
+      "Back to 7 + 5.",
+      "The low column adds two ones. Write zero and carry one.",
+      "The next column must include that carry."
+    ],
+    "source": "alu"
+  },
+  {
+    "id": "sequential",
+    "voice": "怎样把结果留到下一拍？先给寄存器送入数据，再让时钟跳到高电平。输出更新了。",
+    "zh": [
+      "怎样把结果留到下一拍？",
+      "先给寄存器送入数据，再让时钟跳到高电平。",
+      "输出更新了。"
+    ],
+    "en": [
+      "How do we keep the result until the next cycle?",
+      "Apply data, then drive the register clock high.",
+      "The output updates."
+    ],
+    "source": "register"
+  },
+  {
+    "id": "cpu",
+    "voice": "在处理器里，几条指令可以同时工作。看这一拍，有的正在取指，有的已经准备写回。",
+    "zh": [
+      "在处理器里，几条指令可以同时工作。",
+      "看这一拍，有的正在取指，",
+      "有的已经准备写回。"
+    ],
+    "en": [
+      "A processor can overlap instructions.",
+      "In this cycle one instruction is fetched",
+      "while another reaches write-back."
+    ],
+    "source": "cpu"
+  },
+  {
+    "id": "stall",
+    "voice": "如果加法需要的数据还没从内存读出来呢？逐拍走一遍，就能看到流水线为它停了一拍。",
+    "zh": [
+      "如果加法需要的数据还没从内存读出来呢？",
+      "逐拍走一遍，",
+      "就能看到流水线为它停了一拍。"
+    ],
+    "en": [
+      "What if the addition depends on a pending load?",
+      "Step through the cycles.",
+      "The pipeline stalls for one cycle."
+    ],
+    "source": "stall"
+  },
+  {
+    "id": "cache",
+    "voice": "同一块矩阵，按行读和按列读，结果一样。缓存的命中率，却可能相差很远。",
+    "zh": [
+      "同一块矩阵，按行读和按列读，结果一样。",
+      "缓存的命中率，却可能相差很远。"
+    ],
+    "en": [
+      "Two traversal orders visit the same matrix elements.",
+      "Their cache hit rates can be very different."
+    ],
+    "source": "cache"
+  },
+  {
+    "id": "bento",
+    "voice": "把数组放在连续地址上。读到一个元素时，旁边的几个元素，往往已经跟着它进了缓存。",
+    "zh": [
+      "把数组放在连续地址上。",
+      "读到一个元素时，旁边的几个元素，",
+      "往往已经跟着它进了缓存。"
+    ],
+    "en": [
+      "Store the array at consecutive addresses.",
+      "A single read often brings adjacent elements",
+      "into the cache in the same block."
+    ],
+    "source": "bento"
+  },
+  {
+    "id": "silicon",
+    "voice": "把这些电路放到同一颗芯片上。下方排着标准单元，上方的金属层负责连接它们。",
+    "zh": [
+      "把这些电路放到同一颗芯片上。",
+      "下方排着标准单元，",
+      "上方的金属层负责连接它们。"
+    ],
+    "en": [
+      "Place these circuits on a single die.",
+      "Rows of standard cells sit below.",
+      "Metal layers above connect them."
+    ],
+    "source": "macro"
+  },
+  {
+    "id": "route",
+    "voice": "选中一条线，从驱动端出发。经过过孔换层，再沿另一方向，到达接收端。",
+    "zh": [
+      "选中一条线，从驱动端出发。",
+      "经过过孔换层，再沿另一方向，",
+      "到达接收端。"
+    ],
+    "en": [
+      "Pick a net at its driver.",
+      "A via changes layers and the route turns",
+      "toward the receiving pin."
+    ],
+    "source": "route"
+  },
+  {
+    "id": "fabricate",
+    "voice": "制造时，光先在胶里写下图形。显影把窗口打开，刻蚀再把图形转移到下面的材料里。",
+    "zh": [
+      "制造时，光先在胶里写下图形。",
+      "显影把窗口打开，",
+      "刻蚀再把图形转移到下面的材料里。"
+    ],
+    "en": [
+      "Light patterns the resist.",
+      "Development opens windows.",
+      "Etching transfers that pattern into the material below."
+    ],
+    "source": "fab"
+  },
+  {
+    "id": "polish",
+    "voice": "沟槽填满铜以后，表面还连成一片。磨去多余的金属，两根导线才真正分开。",
+    "zh": [
+      "沟槽填满铜以后，表面还连成一片。",
+      "磨去多余的金属，两根导线才真正分开。"
+    ],
+    "en": [
+      "After filling the trenches, copper still bridges the surface.",
+      "Polish away the excess to isolate the lines."
+    ],
+    "source": "cmp"
+  },
+  {
+    "id": "assembly",
+    "voice": "最后，给这道加法写三条指令。前两条装入七和五，第三条，指定相加的寄存器。",
+    "zh": [
+      "最后，给这道加法写三条指令。",
+      "前两条装入 7 和 5。",
+      "第三条，指定相加的寄存器。"
+    ],
+    "en": [
+      "Write three instructions for our addition.",
+      "The first two load 7 and 5.",
+      "The third names the registers to add."
+    ],
+    "source": "assembly"
+  },
+  {
+    "id": "binary",
+    "voice": "这三十二个零和一，告诉处理器，读哪两个寄存器，做什么运算，又把结果写到哪里。",
+    "zh": [
+      "这 32 个 0 和 1 告诉处理器，",
+      "读哪两个寄存器，做什么运算，",
+      "又把结果写到哪里。"
+    ],
+    "en": [
+      "These 32 bits tell the processor",
+      "which registers to read, what to compute",
+      "and where to write the result."
+    ],
+    "source": "binary"
+  },
+  {
+    "id": "forward",
+    "voice": "译码时读到的数，竟然还是零。到了执行级，旁路及时送来了七和五。",
+    "zh": [
+      "译码时读到的数，竟然还是 0。",
+      "到了执行级，旁路及时送来了 7 和 5。"
+    ],
+    "en": [
+      "The values read in decode are both still zero.",
+      "Forwarding delivers 7 and 5 to execute just in time."
+    ],
+    "source": "forward"
+  },
+  {
+    "id": "bit",
+    "voice": "选中第二位，从零开始数。两个输入都是一，低位又送来一个进位，所以这一位写一，继续进一。",
+    "zh": [
+      "选中第 2 位，从 0 开始数。",
+      "两个输入都是 1，低位又送来一个进位。",
+      "所以这一位写 1，继续进 1。"
+    ],
+    "en": [
+      "Select bit 2, counting from zero.",
+      "The inputs are both one and a carry comes in.",
+      "This column writes one and carries another one."
+    ],
+    "source": "bit"
+  },
+  {
+    "id": "switch",
+    "voice": "点开求和的异或门。刚才看到的那一位，就由眼前这些开关共同决定。",
+    "zh": [
+      "点开求和的异或门。",
+      "刚才看到的那一位，就由眼前这些开关共同决定。"
+    ],
+    "en": [
+      "Open the XOR gate that produces the sum.",
+      "These switches determine that bit together."
+    ],
+    "source": "switch"
+  },
+  {
+    "id": "result",
+    "voice": "第七拍，结果写回。十二。换掉任意一个输入，你就能亲手，再走一遍这条路。",
+    "zh": [
+      "第 7 拍，结果写回。",
+      "12。",
+      "换掉任意一个输入，你就能亲手再走一遍这条路。"
+    ],
+    "en": [
+      "Cycle 7 writes the result back.",
+      "Twelve.",
+      "Change either input to take the journey again."
+    ],
+    "source": "result"
+  },
+  {
+    "id": "end",
+    "voice": "",
+    "zh": [
+      ""
+    ],
+    "en": [
+      ""
+    ],
+    "source": "end"
+  }
+]

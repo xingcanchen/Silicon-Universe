@@ -1,0 +1,263 @@
+﻿1
+00:00:00,233 --> 00:00:02,433
+Seven plus five is twelve.
+
+2
+00:00:02,433 --> 00:00:05,450
+You can probably answer without thinking.
+
+3
+00:00:05,450 --> 00:00:09,233
+How does a piece of silicon do it?
+
+4
+00:00:10,183 --> 00:00:11,600
+Welcome to Silicon Universe.
+
+5
+00:00:11,600 --> 00:00:14,383
+Rotate the chip and choose a starting point.
+
+6
+00:00:14,383 --> 00:00:16,667
+Let’s begin at the smallest scale.
+
+7
+00:00:18,267 --> 00:00:22,300
+In bulk silicon, each atom bonds to four neighbors.
+
+8
+00:00:22,300 --> 00:00:25,500
+Orbit the lattice to see the tetrahedron.
+
+9
+00:00:26,650 --> 00:00:29,267
+Apply reverse bias to the junction.
+
+10
+00:00:29,267 --> 00:00:31,683
+The depletion region widens.
+
+11
+00:00:31,683 --> 00:00:35,300
+Reverse the bias and watch the barrier fall.
+
+12
+00:00:36,317 --> 00:00:39,200
+Raise the gate voltage.
+
+13
+00:00:39,200 --> 00:00:41,733
+Above threshold the channel conducts.
+
+14
+00:00:41,733 --> 00:00:44,950
+The plots below show the change in current.
+
+15
+00:00:46,383 --> 00:00:47,483
+Separate the device layers.
+
+16
+00:00:47,483 --> 00:00:51,217
+The gate goes from a flat surface to three sides,
+
+17
+00:00:51,217 --> 00:00:53,267
+then wraps all the way around each sheet.
+
+18
+00:00:54,250 --> 00:00:56,983
+When does the output go high?
+
+19
+00:00:56,983 --> 00:00:58,633
+Toggle the two inputs of an XOR gate.
+
+20
+00:00:58,633 --> 00:01:01,550
+Only different inputs produce a one.
+
+21
+00:01:02,850 --> 00:01:05,917
+Inspect a gate as a three-dimensional cell.
+
+22
+00:01:05,917 --> 00:01:09,367
+Follow the metal to the conducting transistors.
+
+23
+00:01:11,067 --> 00:01:12,500
+Back to 7 + 5.
+
+24
+00:01:12,500 --> 00:01:16,367
+The low column adds two ones. Write zero and carry one.
+
+25
+00:01:16,367 --> 00:01:18,817
+The next column must include that carry.
+
+26
+00:01:19,900 --> 00:01:21,950
+How do we keep the result until the next cycle?
+
+27
+00:01:21,950 --> 00:01:26,233
+Apply data, then drive the register clock high.
+
+28
+00:01:26,233 --> 00:01:27,517
+The output updates.
+
+29
+00:01:28,950 --> 00:01:32,100
+A processor can overlap instructions.
+
+30
+00:01:32,100 --> 00:01:34,717
+In this cycle one instruction is fetched
+
+31
+00:01:34,717 --> 00:01:36,483
+while another reaches write-back.
+
+32
+00:01:37,850 --> 00:01:41,167
+What if the addition depends on a pending load?
+
+33
+00:01:41,167 --> 00:01:42,600
+Step through the cycles.
+
+34
+00:01:42,600 --> 00:01:44,933
+The pipeline stalls for one cycle.
+
+35
+00:01:46,467 --> 00:01:50,633
+Two traversal orders visit the same matrix elements.
+
+36
+00:01:50,633 --> 00:01:53,950
+Their cache hit rates can be very different.
+
+37
+00:01:55,600 --> 00:01:57,600
+Store the array at consecutive addresses.
+
+38
+00:01:57,600 --> 00:02:00,883
+A single read often brings adjacent elements
+
+39
+00:02:00,883 --> 00:02:03,067
+into the cache in the same block.
+
+40
+00:02:04,200 --> 00:02:07,000
+Place these circuits on a single die.
+
+41
+00:02:07,000 --> 00:02:08,717
+Rows of standard cells sit below.
+
+42
+00:02:08,717 --> 00:02:11,367
+Metal layers above connect them.
+
+43
+00:02:12,783 --> 00:02:15,567
+Pick a net at its driver.
+
+44
+00:02:15,567 --> 00:02:18,617
+A via changes layers and the route turns
+
+45
+00:02:18,617 --> 00:02:19,817
+toward the receiving pin.
+
+46
+00:02:20,950 --> 00:02:23,933
+Light patterns the resist.
+
+47
+00:02:23,933 --> 00:02:26,083
+Development opens windows.
+
+48
+00:02:26,083 --> 00:02:29,083
+Etching transfers that pattern into the material below.
+
+49
+00:02:30,633 --> 00:02:33,800
+After filling the trenches, copper still bridges the surface.
+
+50
+00:02:33,800 --> 00:02:37,900
+Polish away the excess to isolate the lines.
+
+51
+00:02:39,467 --> 00:02:42,417
+Write three instructions for our addition.
+
+52
+00:02:42,417 --> 00:02:44,933
+The first two load 7 and 5.
+
+53
+00:02:44,933 --> 00:02:47,833
+The third names the registers to add.
+
+54
+00:02:48,883 --> 00:02:51,617
+These 32 bits tell the processor
+
+55
+00:02:51,617 --> 00:02:54,317
+which registers to read, what to compute
+
+56
+00:02:54,317 --> 00:02:55,817
+and where to write the result.
+
+57
+00:02:57,200 --> 00:03:00,017
+The values read in decode are both still zero.
+
+58
+00:03:00,017 --> 00:03:03,900
+Forwarding delivers 7 and 5 to execute just in time.
+
+59
+00:03:05,217 --> 00:03:08,083
+Select bit 2, counting from zero.
+
+60
+00:03:08,083 --> 00:03:11,133
+The inputs are both one and a carry comes in.
+
+61
+00:03:11,133 --> 00:03:14,017
+This column writes one and carries another one.
+
+62
+00:03:14,700 --> 00:03:16,683
+Open the XOR gate that produces the sum.
+
+63
+00:03:16,683 --> 00:03:21,333
+These switches determine that bit together.
+
+64
+00:03:22,700 --> 00:03:25,017
+Cycle 7 writes the result back.
+
+65
+00:03:25,017 --> 00:03:25,900
+Twelve.
+
+66
+00:03:25,900 --> 00:03:30,367
+Change either input to take the journey again.

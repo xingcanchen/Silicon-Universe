@@ -1,0 +1,30 @@
+{
+  "file": "media/Silicon-Universe-60s.mp4",
+  "duration": 60.0,
+  "frames": 3600,
+  "video": "h264",
+  "audio": "aac",
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 60,
+  "checks_seconds_ms_correlation": [
+    [
+      2,
+      0.0,
+      1.0
+    ],
+    [
+      30.0,
+      0.0,
+      1.0
+    ],
+    [
+      54.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "bytes": 85273308
+}

@@ -1,0 +1,47 @@
+$version Silicon Universe $end
+$comment One logical sample per tick. First column is the CSV sample label. $end
+$timescale 1ns $end
+$scope module lab $end
+$var wire 1 v0 s0_IF_ADD $end
+$var wire 1 v1 s1_ID_ADD $end
+$var wire 1 v2 s2_EX_ADD $end
+$var wire 1 v3 s3_MEM_ADD $end
+$var wire 1 v4 s4_WB_ADD $end
+$var wire 3 v5 s5_x1 $end
+$var wire 3 v6 s6_x2 $end
+$var wire 4 v7 s7_x3 $end
+$var wire 4 v8 s8_ALU_result $end
+$upscope $end
+$enddefinitions $end
+#0
+0v0
+0v1
+0v2
+0v3
+0v4
+b0 v5
+b0 v6
+b0 v7
+bx v8
+#1
+#2
+1v0
+b111 v8
+#3
+0v0
+1v1
+b101 v8
+#4
+0v1
+1v2
+b111 v5
+b1100 v8
+#5
+0v2
+1v3
+b101 v6
+bx v8
+#6
+0v3
+1v4
+b1100 v7

@@ -1,0 +1,86 @@
+.phy-lab{--phy-soft:#9db0c8;--phy-important:#d3e6ff;--phy-surface:#0c1725e6;--phy-gap:clamp(13px,1.28vw,26px)}
+.phy-lab .su-rail .su-panel{gap:clamp(.65rem,1.14vh,1.15rem)}
+.phy-lab .su-stat strong{font-size:1.1rem;white-space:nowrap}
+.phy-lab .su-stat{padding:.67rem .7rem}
+.phy-lab .su-stat>div{font-size:.83rem}
+.phy-lab .su-tabs{align-items:stretch}
+.phy-lab .su-slider label{line-height:1.42}
+.phy-space{flex:1}
+.phy-tag,.phy-regime,.phy-symbol,.phy-plain{display:inline-flex;align-items:center;gap:.42em}
+.phy-regime{font-size:.87rem;line-height:1.2;letter-spacing:.01em}
+.phy-regime::before{content:"";display:inline-block;width:6px;height:6px;background:currentColor;border-radius:50%}
+.phy-plain,.phy-part-info button{border:none;background:transparent;color:var(--muted);font-size:.87rem;padding:3px 5px}
+.phy-subtle{font-size:.865rem;line-height:1.58;color:var(--phy-soft)}
+.phy-math{font: .86rem/1.55 var(--mono);color:#bed7f1;display:flex;flex-direction:column;gap:.45rem;padding:.9rem;border:1px solid #2b405a;border-radius:7px;background:#0a1422;overflow-wrap:anywhere}
+.phy-math p{color:var(--muted)}
+.phy-math .is-on{color:var(--cyan)}
+.phy-list{display:flex;flex-direction:column;gap:.44rem;font-size:.875rem;color:var(--muted)}
+.phy-list>div{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.22rem .6rem}
+.phy-list b{font: .95em var(--mono);color:var(--text)}
+.phy-overlay{pointer-events:none;position:absolute;z-index:1;text-shadow:0 1px 8px #04070f,0 0 15px #04070f;user-select:none}
+.phy-top-left{top:var(--phy-gap);left:var(--phy-gap)}
+.phy-top-left>small{font-size:.78rem;letter-spacing:.065em;font-weight:500;color:#96aec9}
+.phy-value{display:flex;align-items:center;gap:.76rem;font:500 clamp(18px,1.3vw,27px)/1.4 var(--display);color:#e5f1ff;margin-top:4px;font-variant-numeric:tabular-nums}
+.phy-value>span{font:500 .87rem var(--sans);color:var(--blue)}
+.phy-top-right{position:absolute;right:var(--phy-gap);top:var(--phy-gap);z-index:1;display:flex;gap:7px;align-items:center}
+.phy-top-right>.su-tabs,.phy-top-right>.su-btn{background:#0c1623dc}
+.phy-bottom-left{left:var(--phy-gap);bottom:calc(var(--phy-gap) * .98);font-size:.90rem;color:#b7c8de;display:flex;align-items:center;flex-wrap:wrap;gap:.52rem 1.5rem;max-width:calc(100% - 80px)}
+.phy-symbol::before{display:inline-block;content:"";width:.59rem;height:.59rem;border-radius:50%;background:currentColor}
+.phy-symbol.electron{color:#76f2e4}
+.phy-symbol.current{color:#f0ce95}
+.phy-symbol.current::before{border-radius:0;width:.5rem;height:.5rem;background:transparent;transform:rotate(45deg);border-right:2px solid currentColor;border-top:2px solid currentColor;margin-right:3px}
+.phy-symbol.hole{color:#ffb47a}
+.phy-symbol.hole::before{background:transparent;border:1.5px solid currentColor}
+.phy-symbol.boron{color:#f6ab74}
+.phy-symbol.phosphorus{color:#6ed6fb}
+.phy-symbol.si{color:#a5b8d3}
+.phy-part-info{position:absolute;bottom:calc(var(--phy-gap) + 29px);left:var(--phy-gap);max-width:min(28rem,60%);z-index:3;background:var(--phy-surface);border:1px solid #3e536e;border-radius:8px;padding:.66rem .88rem;color:#dbeaff;font-size:.94rem;line-height:1.55;box-shadow:0 4px 21px #0003;backdrop-filter:blur(15px)}
+.phy-part-info p{font-size:.9rem;color:#afc3db;margin-top:3px}
+.phy-part-info .row{margin-top:5px;gap:9px}
+.phy-part-info button{display:inline-flex;align-items:center;gap:5px}
+.phy-part-info .row button{color:var(--blue);padding:4px 0}
+.phy-parts{display:flex;flex-wrap:wrap;gap:6px}
+.phy-parts button{padding:4px 9px;min-height:28px;min-width:max-content;font-size:.86rem;flex:1 1 auto}
+.phy-graphs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));height:clamp(154px,21.5vh,285px);min-width:0;color:var(--muted)}
+.phy-graph{min-width:0;min-height:0;padding:.62rem var(--pad) .47rem;display:flex;flex-direction:column;gap:.44rem}
+.phy-graph+.phy-graph{border-left:1px solid var(--line)}
+.phy-graph-head{display:flex;align-items:center;justify-content:space-between;gap:.5rem;min-height:1.65rem;font-size:.84rem;line-height:1.4;white-space:nowrap}
+.phy-graph-head strong{font:500 .965rem var(--sans);color:#dcecff}
+.phy-graph-head strong:empty{display:none}
+.phy-graph-head .row{gap:.75rem;line-height:1.4}
+.phy-graph-head .mono{font-size:.84rem;color:#b7cee6}
+.phy-graph-head .su-tabs{padding:2px;gap:1px}
+.phy-graph-head .su-tabs button{font-size:.825rem;min-height:0;padding:2px .48em}
+.phy-graph-area{flex:1;min-width:0;min-height:0;position:relative}
+.phy-graph-area svg{position:absolute;inset:0;display:block;cursor:crosshair;user-select:none;touch-action:none;overflow:visible}
+.phy-graph-area text{fill:#92a8c3;font:clamp(10px,.67vw,13px) var(--mono);pointer-events:none}
+.phy-graph-area .phy-axis{fill:#b0c3dc;font-size:.8rem}
+.phy-key-ref{color:#a3b5cc;display:inline-flex;gap:6px;align-items:center;font:.82rem var(--mono)}
+.phy-key-ref::before{content:"";display:inline-block;width:1.5rem;height:1px;border-bottom:1px dashed currentColor}
+.phy-sweep{display:flex;gap:.32rem}
+.phy-sweep>.su-btn{flex:1;font-size:.84rem;padding:3px 6px;min-height:29px}
+.phy-fine{font-size:.83rem;color:#9bb2cc;line-height:1.54}
+.phy-lab .su-rail .phy-sample-tabs button{padding-inline:5px;font-size:.85rem}
+.phy-sample-tabs{display:flex}
+.phy-value>small{font:500 .92rem var(--mono);color:var(--muted)}
+.phy-shot{display:inline-block;margin-top:.57rem;letter-spacing:.013em;font-weight:500;color:#b3c6db;max-width:25rem}
+@media(max-width:1500px){.phy-shot{font-size:.89rem;max-width:17rem}}
+@media(max-height:820px),(max-width:1420px){
+ .phy-lab .su-rail .su-panel{gap:9px}
+ .phy-lab .su-rail .su-slider{gap:2px}
+ .phy-lab .su-stat{padding:.54rem .6rem}
+ .phy-lab .su-stat strong{font-size:1.03rem}
+ .phy-lab .su-tools>.su-btn{font-size:.87rem;padding-inline:.65rem}
+ .phy-graph{padding:7px 10px 5px;gap:4px}
+ .phy-graph-head .row{gap:.56rem}
+ .phy-graph-head .mono{font-size:11px}
+ .phy-top-right .su-tabs button{font-size:11.6px}
+}
+@media(max-width:1170px){
+ .phy-lab .su-tools .su-btn{font-size:11px;gap:4px;padding:5px 6px}
+ .phy-lab .su-tabs button{font-size:11.5px}
+ .phy-graph-head .row,.phy-graph-head .mono,.phy-graph-head strong{font-size:10.5px}
+ .phy-graph-head .su-tabs button{font-size:10px}
+ .phy-lab .su-tools .phy-space{display:none}
+}
+

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Silicon Universe · 实验手册</title>
+<link rel="icon" href="build/app/logo.svg">
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;scroll-padding-top:110px;background:#060607;color:#f5f5f7;font:16px/1.65 "Segoe UI","Microsoft YaHei UI",sans-serif}body{margin:auto;width:min(88%,1100px)}
+header,nav,.row,section a{display:flex;align-items:center;gap:16px}
+header{height:80px;font-size:18px;letter-spacing:-.045em;font-weight:650;gap:8px}
+header button{margin-left:auto}
+main{padding:7.5vh 0 40px}
+h1{font-size:clamp(46px,6vw,80px);letter-spacing:-.055em;margin:16px 0 20px;line-height:1.1;font-weight:650;text-wrap:balance}
+h2,h3,p{margin:0}h2{font-size:clamp(25px,3vw,42px);letter-spacing:-.045em;font-weight:620;line-height:1.25;padding:8px 0 30px}
+h3{font-size:clamp(22px,2vw,29px);letter-spacing:-.03em;font-weight:600;line-height:1.25}
+a{color:inherit;text-decoration:none}
+main p{max-width:800px;font-size:clamp(16px,1.4vw,19px)}
+p{color:#b4b4bd}article p{color:#d6d6db;margin-bottom:15px}
+code,.eyebrow{font:500 13px/1.3 Consolas,monospace;letter-spacing:.06em;color:#e6b382}
+button,input,select,.pill{font:inherit;font-size:15px;background:#171719;color:inherit;border:1px solid #343436;padding:7px 20px;border-radius:50px}
+button,select{cursor:pointer}.pill{font-weight:600;color:#101012;background:white;border-color:white}
+.row{flex-wrap:wrap;margin:30px 0 0;gap:12px}.row a+.pill{background:#181819;border-color:#333;color:#eee}
+nav{padding:16px 0;position:sticky;top:0;background:#060607f5;z-index:1;border-bottom:1px solid #303033}
+input{width:50%;min-width:0}select{max-width:42%}#count{margin-left:auto;text-align:right;white-space:nowrap}
+section{padding:5vh 0 0}article{border-top:1px solid #222226;padding:30px 0 28px;display:grid;grid-template-columns:34% 1fr;gap:5%}
+aside code{display:block;padding-bottom:12px}section a{gap:10px;font-size:15px;font-weight:500;margin-top:17px;color:#90c5ff}
+a:hover,button:hover{color:#efb883}.pill:hover{background-color:#efb883;color:#151517}
+:focus-visible{outline:2px solid #89c2ff;outline-offset:3px}
+ol{margin:0;padding:0 0 0 1.45em}li{color:#a6a6ae;padding-left:.25em}li+li{margin-top:7px}
+li::marker{color:#e3ad78}
+footer{padding:65px 0;text-align:center;color:#929297}
+@media(max-width:720px){body{width:90%}main{padding:28px 0 20px}article{display:block}aside{margin-bottom:16px}nav{gap:8px}select,input{padding:8px 12px}#count{font-size:11px}.row a{padding:8px 17px}section{padding:28px 0 0}}
+@media print{*{color:black!important;background:white!important}header,nav,.row,section a,footer{display:none}article{break-inside:avoid}section{break-before:page}body{width:100%;font-size:11pt}}
+</style>
+</head>
+<body id="top">
+<header><img src="build/app/logo.svg" width="31" alt="">Silicon Universe<button id="lang">English</button></header>
+<main><span class="eyebrow">SILICON UNIVERSE　/　LAB WORKBOOK</span><h1></h1><p id="intro"></p><div class="row"><a class="pill" id="go" target="_blank" rel="noopener"></a><a class="pill" id="all" target="_blank" rel="noopener"></a></div></main>
+<nav><input type="search" id="q" autocomplete="off"><select id="chapter"></select><code id="count" role="status"></code></nav>
+<div id="labs"></div>
+<footer><a href="#top">↑　Silicon Universe　·　1.0</a></footer>
+<script id="records" type="application/json">__DATA__</script>
+<script>
+const {labs,chapters}=JSON.parse(document.getElementById('records').textContent);
+const $=s=>document.querySelector(s),n=x=>String(x).padStart(2,'0');
+let en=location.hash==='#en';
+const t=(a,b)=>en?b:a, tr=pair=>pair[+en];
+const app=(query='')=>'build/app/index.html?lang='+t('zh','en')+query;
+function el(parent,tag,value){
+ const elem=document.createElement(tag);
+ if(value!=null)elem.textContent=value;
+ parent.append(elem);return elem
+}
+function draw(){
+ const ch=Number($('#chapter').value);
+ const terms=$('#q').value.trim().toLowerCase().split(/\s+/);
+ const root=$('#labs');root.replaceChildren();let total=0;
+ for(const c of chapters){
+  if(ch&&ch!==c.n)continue;
+  let s;
+  labs.filter(e=>e.ch===c.n).forEach((e,j)=>{
+   const text=[...e.title,...e.goal,...e.steps.flat(),e.id,...c.name,n(c.n)+'.'+n(j+1)].join(' ').toLowerCase();
+   if(terms.some(x=>!text.includes(x)))return;
+   total++;
+   if(!s){s=el(root,'section');el(s,'h2',n(c.n)+'　'+tr(c.name))}
+   const item=el(s,'article'),a=el(item,'aside'),content=el(item,'div');
+   el(a,'code',n(c.n)+'.'+n(j+1));el(a,'h3',tr(e.title));
+   const link=el(a,'a',t('打开实验 ↗','Open lab ↗'));link.target='_blank';link.rel='noopener';link.href=app('&ch='+c.n+'&mode=lab&preset='+encodeURIComponent(e.id));
+   el(content,'p',tr(e.goal));
+   const steps=el(content,'ol');
+   for(const step of e.steps)el(steps,'li',tr(step));
+  })
+ }
+ if(!total)el(root,'section',t('没有匹配的实验。试试“进位”或“缓存”。','No matches. Try “carry” or “cache”.'));
+ $('#count').textContent=total+' / '+labs.length
+}
+function language(){
+ document.documentElement.lang=t('zh-CN','en');document.title='Silicon Universe · '+t('实验手册','Lab workbook');
+ $('#lang').textContent=t('English','中文');$('h1').textContent=t('从一次加法开始。','Start with a sum.');
+ $('#intro').textContent=t('用 49 个实验走完从硅晶格到处理器的旅程。桌面版请双击 Start.cmd，按 Ctrl + K 搜索实验名。下方链接会直接打开离线浏览器版，学习记录与桌面版分开保存。','Explore 49 experiments from silicon crystals to a working processor. For the desktop app, run Start.cmd and search by title with Ctrl + K. The links here open the offline browser version, which keeps separate progress.');
+ $('#go').textContent=t('追踪 7 + 5 ↗','Follow 7 + 5 ↗');$('#go').href=app('&ch=9&mode=lab&preset=journey-add');
+ $('#all').textContent=t('进入首页 ↗','Open home ↗');$('#all').href=app();
+ const q=$('#q'),c=$('#chapter'),prev=c.value||'0';q.placeholder=t('搜索名称、知识点或编号','Search title, concept or number');q.setAttribute('aria-label',q.placeholder);
+ c.setAttribute('aria-label',t('选择章节','Select a chapter'));c.replaceChildren();el(c,'option',t('全部章节','All chapters')).value='0';
+ for(const x of chapters)el(c,'option',n(x.n)+'　'+tr(x.short)).value=x.n;
+ c.value=prev;draw()
+}
+$('#lang').onclick=()=>{en=!en;language()};$('#chapter').onchange=draw;$('#q').oninput=draw;language();
+</script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+{
+  "started": "2026-12-20T04:19:46.412Z",
+  "chapters": [
+    {
+      "ch": 1,
+      "duration": 30,
+      "elapsed": 16.207799999997015,
+      "cinematic": true,
+      "full": true,
+      "title": "Silicon Universe · 半导体微观世界",
+      "time": 18.672,
+      "visible": "visible"
+    },
+    {
+      "ch": 2,
+      "duration": 30,
+      "elapsed": 16.201200000002974,
+      "cinematic": true,
+      "full": true,
+      "title": "Silicon Universe · 晶体管",
+      "time": 49.379,
+      "visible": "visible"
+    },
+    {
+      "ch": 3,
+      "duration": 24,
+      "elapsed": 13.000599999994034,
+      "cinematic": true,
+      "full": true,
+      "title": "Silicon Universe · CMOS 逻辑",
+      "time": 76.323,
+      "visible": "visible"
+    },
+    {
+      "ch": 4,
+      "duration": 25,
+      "elapsed": 13.601499999999993,
+      "cinematic": true,
+      "full": true,
+      "title": "Silicon Universe · 构建数字系统",
+      "time": 101.029,
+      "visible": "visible"
+    },
+    {
+      "ch": 5,
+      "duration": 26,
+      "elapsed": 14.202099999994035,
+      "cinematic": true,
+      "full": true,
+      "title": "Silicon Universe · 处理器内部",
+      "time": 126.762,
+      "visible": "visible"
+    },
+    {
+      "ch": 6,
+      "duration": 26,
+      "elapsed": 14.204099999994035,
+      "cinematic": true,
+      "full": true,
+      "title": "Silicon Universe · 存储系统",
+      "time": 152.852,
+      "visible": "visible"
+    },
+    {
+      "ch": 7,
+      "duration": 30,
+      "elapsed": 16.203899999991055,
+      "cinematic": true,
+      "full": true,
+      "title": "Silicon Universe · 芯片物理设计",
+      "time": 181.626,
+      "visible": "visible"
+    },
+    {
+      "ch": 8,
+      "duration": 34,
+      "elapsed": 18.400899999991058,
+      "cinematic": true,
+      "full": true,
+      "title": "Silicon Universe · 芯片制造",
+      "time": 214.268,
+      "visible": "visible"
+    },
+    {
+      "ch": 9,
+      "duration": 50,
+      "elapsed": 27.003099999994042,
+      "cinematic": true,
+      "full": true,
+      "title": "Silicon Universe · 完整计算旅程",
+      "time": 256.947,
+      "visible": "visible"
+    }
+  ],
+  "errors": [],
+  "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "pauseVerified": true,
+  "wallSeconds": 279.951,
+  "result": "x3　/　7 个周期\n7 ＋ 5 =\n12\n0x0000000C　00000000 00000000 00000000 00001100\n流水线、解释器、逐位加法和开关网络一致",
+  "storageUnchanged": true,
+  "exitChapter": 9,
+  "nominalSeconds": 275,
+  "passed": true
+}

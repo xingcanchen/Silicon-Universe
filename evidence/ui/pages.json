@@ -1,0 +1,59 @@
+{
+  "base": "build/验收 1.0.0/web/Silicon-Universe-Website",
+  "started": "2026-12-20T04:21:02.233Z",
+  "runs": [
+    {
+      "page": "index",
+      "width": 1440,
+      "height": 900,
+      "model": "WebGL",
+      "video": [
+        1920,
+        1080,
+        60
+      ],
+      "pipeline": true,
+      "overflow": true
+    },
+    {
+      "page": "index",
+      "width": 393,
+      "height": 852,
+      "model": "Fallback",
+      "video": [
+        1920,
+        1080,
+        60
+      ],
+      "pipeline": true,
+      "overflow": true
+    },
+    {
+      "page": "portfolio",
+      "width": 1440,
+      "height": 900,
+      "model": "WebGL",
+      "video": [
+        1920,
+        1080,
+        60
+      ],
+      "pipeline": true,
+      "overflow": true
+    },
+    {
+      "page": "portfolio",
+      "width": 393,
+      "height": 852,
+      "model": "Fallback",
+      "video": [
+        1920,
+        1080,
+        60
+      ],
+      "pipeline": true,
+      "overflow": true
+    }
+  ],
+  "errors": []
+}

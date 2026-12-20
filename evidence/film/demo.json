@@ -1,0 +1,30 @@
+{
+  "file": "media/Silicon-Universe-Demo.mp4",
+  "duration": 216.15,
+  "frames": 12969,
+  "video": "h264",
+  "audio": "aac",
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 60,
+  "checks_seconds_ms_correlation": [
+    [
+      2,
+      0.0,
+      0.99998
+    ],
+    [
+      108.075,
+      0.0,
+      0.99999
+    ],
+    [
+      210.15,
+      0.0,
+      0.99996
+    ]
+  ],
+  "bytes": 236254245
+}

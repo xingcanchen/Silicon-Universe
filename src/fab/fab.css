@@ -1,0 +1,15 @@
+.fab .su-stage{background:radial-gradient(ellipse at 48% 64%,#1d1d21,#000 66%)}
+.fab-title{position:absolute;pointer-events:none;top:5%;left:4%;max-width:90%;text-shadow:0 3px 18px #0002;animation:materialize .7s var(--out) both}
+.fab-title small{font-size:clamp(11px,.83vw,18px);letter-spacing:.1em;color:#acacb3}
+.fab-title h2{font-size:clamp(25px,2.55vw,54px);margin-top:6px}
+.fab-controls{display:grid;align-items:center;grid-template-columns:auto 1fr auto;gap:10px;padding:7px 15px;background:#050507}
+.fab-controls .su-btn{border-radius:50%;width:34px;height:34px;padding:0}
+.fab-swatch{display:flex;gap:11px;align-items:center;font-weight:520;font-size:1.08rem}
+.fab-swatch i{display:block;width:19px;height:19px;border-radius:7px;background:linear-gradient(140deg,#fff,#848491 62%,#404044);box-shadow:inset 0 1px #fff6}
+.fab-swatch .mat-1,.fab-swatch .mat-4,.fab-swatch .mat-6{background:linear-gradient(140deg,#effbff,#73c7ed,#48819c)}
+.fab-swatch .mat-2,.fab-swatch .mat-3,.fab-swatch .mat-7,.fab-swatch .mat-8{background:linear-gradient(140deg,#ffdab4,#d98959,#7d430b)}
+.fab-swatch .mat-5{background:linear-gradient(140deg,#a9d6ff,#4991fc,#23466e)}
+.fab-lesson{font-size:.96rem;line-height:1.77;color:#c3c3cb}
+.fab-caption{position:absolute;bottom:0;left:0;right:0;text-align:center;padding:6vh 8vw 4.8vh;pointer-events:none;color:white;background:linear-gradient(transparent,#000c);font-size:clamp(18px,1.58vw,36px);text-shadow:0 3px 14px #000}
+@media(max-width:1300px){.fab-controls .su-select{max-width:145px}.fab-controls{padding:3px 12px}}
+

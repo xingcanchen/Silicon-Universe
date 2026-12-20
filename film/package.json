@@ -1,0 +1,5 @@
+{
+  "name":"silicon-universe-films","version":"1.0.0","private":true,"type":"module",
+  "scripts":{"studio":"remotion studio src/index.jsx --port=3651","proof":"remotion render src/index.jsx Proof ../media/Proof.mp4 --is-production=false --concurrency=6","demo":"remotion render src/index.jsx Demo ../media/Silicon-Universe-Demo.mp4 --license-key=free-license --concurrency=3 --image-format=png --crf=15 --x264-preset=slow --timeout=90000","trailer":"remotion render src/index.jsx Portfolio ../media/Silicon-Universe-60s.mp4 --license-key=free-license --concurrency=3 --image-format=png --crf=15 --x264-preset=slow --timeout=90000"},
+  "dependencies":{"@remotion/captions":"4.0.549","@remotion/cli":"4.0.549","@remotion/media":"4.0.549","react":"19.3.1","react-dom":"19.3.1","remotion":"4.0.549"}
+}
